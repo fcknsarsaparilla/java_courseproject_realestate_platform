@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.1"
+             xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+             https://jakarta.ee/xml/ns/persistence/persistence_3_1.xsd">
+
+    <persistence-unit name="realestate" transaction-type="RESOURCE_LOCAL">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <!-- Все JPA-сущности -->
+        <class>com.realestate.entity.User</class>
+        <class>com.realestate.entity.Property</class>
+        <class>com.realestate.entity.Favorite</class>
+        <class>com.realestate.entity.FavoriteId</class>
+        <class>com.realestate.entity.ViewingRequest</class>
+        <class>com.realestate.entity.Transaction</class>
+        <class>com.realestate.entity.AuditLog</class>
+
+        <properties>
+            <!-- ===== Подключение к PostgreSQL ===== -->
+            <!-- ВАЖНО: замените на реальные параметры вашей БД -->
+            <property name="jakarta.persistence.jdbc.driver"
+                      value="org.postgresql.Driver"/>
+            <property name="jakarta.persistence.jdbc.url"
+                      value="jdbc:postgresql://localhost:5432/realestate_db"/>
+            <property name="jakarta.persistence.jdbc.user"
+                      value="postgres"/>
+            <property name="jakarta.persistence.jdbc.password"
+                      value="12345"/>
+
+            <!-- ===== HikariCP Connection Pool ===== -->
+            <!--
+            <property name="hibernate.connection.provider_class"
+                      value="org.hibernate.hikaricp.internal.HikariCPConnectionProvider"/>
+            <property name="hibernate.hikari.maximumPoolSize"     value="10"/>
+            <property name="hibernate.hikari.minimumIdle"         value="2"/>
+            <property name="hibernate.hikari.connectionTimeout"   value="30000"/>
+            <property name="hibernate.hikari.idleTimeout"         value="600000"/>
+            <property name="hibernate.hikari.maxLifetime"         value="1800000"/>
+            <property name="hibernate.hikari.poolName"            value="RealEstatePool"/>
+            -->
+
+            <!-- ===== Hibernate настройки ===== -->
+            <property name="hibernate.dialect"
+                      value="org.hibernate.dialect.PostgreSQLDialect"/>
+            <property name="hibernate.show_sql"           value="false"/>
+            <property name="hibernate.format_sql"         value="true"/>
+            <!-- validate — не трогает схему, только проверяет соответствие -->
+            <property name="hibernate.hbm2ddl.auto"       value="validate"/>
+            <property name="hibernate.jdbc.batch_size"    value="20"/>
+            <property name="hibernate.order_inserts"      value="true"/>
+            <property name="hibernate.order_updates"      value="true"/>
+            <property name="hibernate.jdbc.time_zone"     value="UTC"/>
+
+            <!-- Именование таблиц и столбцов — snake_case -->
+            <property name="hibernate.physical_naming_strategy"
+                      value="org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy"/>
+        </properties>
+    </persistence-unit>
+</persistence>
