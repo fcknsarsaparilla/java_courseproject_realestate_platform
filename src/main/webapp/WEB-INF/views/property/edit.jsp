@@ -34,7 +34,7 @@
                         <div class="col-md-4">
                             <label class="form-label fw-semibold">Валюта</label>
                             <select class="form-select" name="currency">
-                                <option value="RUB" ${property.currency == 'RUB' ? 'selected' : ''}>₽ (рубли)</option>
+                                <option value="BYN" ${property.currency == 'BYN' ? 'selected' : ''}>Br (бел. рубли)</option>
                                 <option value="USD" ${property.currency == 'USD' ? 'selected' : ''}>$ (доллары)</option>
                             </select>
                         </div>

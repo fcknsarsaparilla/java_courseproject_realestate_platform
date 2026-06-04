@@ -45,9 +45,9 @@ public class Property {
     @Column(name = "price", nullable = false, precision = 15, scale = 2)
     private BigDecimal price;
 
-    /** Валюта: RUB или USD */
+    /** Валюта: BYN или USD */
     @Column(name = "currency", length = 3)
-    private String currency = "RUB";
+    private String currency = "BYN";
 
     /** Количество комнат (0 = студия) */
     @Column(name = "rooms")

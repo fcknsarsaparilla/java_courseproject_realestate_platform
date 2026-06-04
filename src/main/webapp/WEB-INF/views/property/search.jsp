@@ -19,7 +19,7 @@
                 <div class="col-md-3">
                     <label class="form-label">Город</label>
                     <input type="text" class="form-control" name="city"
-                           value="${searchDto.city}" placeholder="Москва, СПб...">
+                           value="${searchDto.city}" placeholder="Минск, Гомель...">
                 </div>
                 <div class="col-md-3">
                     <label class="form-label">Тип недвижимости</label>
@@ -38,12 +38,12 @@
                            value="${searchDto.rooms}" min="0" placeholder="Любое">
                 </div>
                 <div class="col-md-3">
-                    <label class="form-label">Цена от (₽)</label>
+                    <label class="form-label">Цена от (Br)</label>
                     <input type="number" class="form-control" name="minPrice"
                            value="${searchDto.minPrice}" min="0" step="100000">
                 </div>
                 <div class="col-md-3">
-                    <label class="form-label">Цена до (₽)</label>
+                    <label class="form-label">Цена до (Br)</label>
                     <input type="number" class="form-control" name="maxPrice"
                            value="${searchDto.maxPrice}" min="0" step="100000">
                 </div>
@@ -152,7 +152,7 @@
                             <div class="d-flex justify-content-between align-items-center">
                                 <span class="fs-5 fw-bold text-success">
                                     <fmt:formatNumber value="${property.price}" type="number" maxFractionDigits="0"/>
-                                    ${property.currency == 'USD' ? '$' : '₽'}
+                                    ${property.currency == 'USD' ? '$' : 'Br'}
                                 </span>
                             </div>
                         </div>

@@ -143,7 +143,7 @@ class UserServiceTest {
             dto.setEmail("user@test.com");
             dto.setPassword("securePass1");
             dto.setFullName("Тест Тестов");
-            dto.setPhone("+7-900-000-00-00");
+            dto.setPhone("+375-29-000-00-00");
             dto.setRole(UserRole.BUYER);
 
             assertEquals("user@test.com", dto.getEmail());

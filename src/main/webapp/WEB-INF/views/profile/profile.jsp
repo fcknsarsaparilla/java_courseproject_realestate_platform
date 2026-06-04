@@ -153,7 +153,7 @@
                                             </a>
                                             <div class="text-muted small">
                                                 <c:out value="${p.city}"/> &bull;
-                                                <fmt:formatNumber value="${p.price}" type="number" maxFractionDigits="0"/> ₽
+                                                <fmt:formatNumber value="${p.price}" type="number" maxFractionDigits="0"/> Br
                                             </div>
                                         </div>
                                         <div class="d-flex align-items-center gap-2">
@@ -190,7 +190,7 @@
                                         </div>
                                         <div class="text-muted small">
                                             От: <c:out value="${tx.buyer.fullName}"/> &bull;
-                                            Цена: <fmt:formatNumber value="${tx.offeredPrice}" type="number" maxFractionDigits="0"/> ₽
+                                            Цена: <fmt:formatNumber value="${tx.offeredPrice}" type="number" maxFractionDigits="0"/> Br
                                         </div>
                                         <c:if test="${not empty tx.message}">
                                             <div class="small mt-1"><c:out value="${tx.message}"/></div>
@@ -281,7 +281,7 @@
                                             </span>
                                         </div>
                                         <div class="text-muted small">
-                                            Ваша цена: <fmt:formatNumber value="${tx.offeredPrice}" type="number" maxFractionDigits="0"/> ₽
+                                            Ваша цена: <fmt:formatNumber value="${tx.offeredPrice}" type="number" maxFractionDigits="0"/> Br
                                         </div>
                                         <c:if test="${tx.status == 'PENDING'}">
                                             <form method="POST" action="${pageContext.request.contextPath}/transaction/cancel" class="mt-2">

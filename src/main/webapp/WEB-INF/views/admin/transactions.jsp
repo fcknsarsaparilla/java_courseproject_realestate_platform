@@ -32,7 +32,7 @@
                             </a>
                         </td>
                         <td><c:out value="${tx.buyer.fullName}"/></td>
-                        <td><fmt:formatNumber value="${tx.offeredPrice}" type="number" maxFractionDigits="0"/> ₽</td>
+                        <td><fmt:formatNumber value="${tx.offeredPrice}" type="number" maxFractionDigits="0"/> Br</td>
                         <td>
                             <span class="badge ${tx.status == 'PENDING' ? 'bg-warning text-dark' :
                                 tx.status == 'ACCEPTED' ? 'bg-success' :

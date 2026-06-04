@@ -27,7 +27,7 @@
                     <div class="mb-3">
                         <label class="form-label fw-semibold">Телефон</label>
                         <input type="tel" class="form-control" name="phone"
-                               value="${formData.phone}" placeholder="+7-900-000-00-00">
+                               value="${formData.phone}" placeholder="+375-29-000-00-00">
                     </div>
                     <div class="mb-3">
                         <label class="form-label fw-semibold">Пароль <span class="text-danger">*</span></label>
