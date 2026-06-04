@@ -89,11 +89,11 @@
             <div class="card-body p-4 text-center">
                 <div class="display-6 fw-bold text-success mb-1">
                     <fmt:formatNumber value="${property.price}" type="number" maxFractionDigits="0"/>
-                    ${property.currency == 'USD' ? '$' : '₽'}
+                    ${property.currency == 'USD' ? '$' : 'Br'}
                 </div>
                 <div class="text-muted small">
                     ≈ <fmt:formatNumber value="${property.price / property.area}" type="number" maxFractionDigits="0"/>
-                    ${property.currency == 'USD' ? '$' : '₽'}/м²
+                    ${property.currency == 'USD' ? '$' : 'Br'}/м²
                 </div>
             </div>
         </div>

@@ -16,7 +16,7 @@
                         <div class="col-12">
                             <label class="form-label fw-semibold">Заголовок *</label>
                             <input type="text" class="form-control" name="title"
-                                   required maxlength="512" placeholder="Например: 2-комн. квартира в центре Москвы">
+                                   required maxlength="512" placeholder="Например: 2-комн. квартира в центре Минска">
                         </div>
                         <div class="col-md-4">
                             <label class="form-label fw-semibold">Тип недвижимости *</label>
@@ -29,7 +29,7 @@
                         <div class="col-md-4">
                             <label class="form-label fw-semibold">Валюта</label>
                             <select class="form-select" name="currency">
-                                <option value="RUB">₽ (рубли)</option>
+                                <option value="BYN">Br (бел. рубли)</option>
                                 <option value="USD">$ (доллары)</option>
                             </select>
                         </div>
@@ -41,7 +41,7 @@
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Город *</label>
                             <input type="text" class="form-control" name="city"
-                                   required placeholder="Москва">
+                                   required placeholder="Минск">
                         </div>
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Адрес *</label>

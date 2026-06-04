@@ -17,7 +17,7 @@
                         <strong><c:out value="${property.title}"/></strong><br>
                         <span class="text-muted">Запрашиваемая цена:
                             <fmt:formatNumber value="${property.price}" type="number" maxFractionDigits="0"/>
-                            ${property.currency == 'USD' ? '$' : '₽'}
+                            ${property.currency == 'USD' ? '$' : 'Br'}
                         </span>
                     </div>
                 </c:if>
@@ -27,7 +27,7 @@
                     <input type="hidden" name="propertyId" value="${property.id}">
 
                     <div class="mb-3">
-                        <label class="form-label fw-semibold">Ваша цена (₽) *</label>
+                        <label class="form-label fw-semibold">Ваша цена (Br) *</label>
                         <input type="number" class="form-control" name="offeredPrice"
                                required min="1" step="1"
                                placeholder="Введите предлагаемую сумму">

@@ -41,7 +41,7 @@ CREATE TABLE IF NOT EXISTS properties (
     address      VARCHAR(512) NOT NULL,
     area         NUMERIC(10, 2) NOT NULL CHECK (area > 0),
     price        NUMERIC(15, 2) NOT NULL CHECK (price > 0),
-    currency     VARCHAR(3) NOT NULL DEFAULT 'RUB',
+    currency     VARCHAR(3) NOT NULL DEFAULT 'BYN',
     rooms        INTEGER CHECK (rooms >= 0),
     floor        INTEGER,
     total_floors INTEGER,
@@ -143,5 +143,5 @@ CREATE OR REPLACE TRIGGER trg_transactions_updated_at
 INSERT INTO users (email, password_hash, full_name, phone, role)
 VALUES ('admin@realestate.com',
         '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lihO',
-        'Администратор системы', '+7-000-000-0000', 'ADMIN')
+        'Администратор системы', '+375-00-000-0000', 'ADMIN')
 ON CONFLICT (email) DO NOTHING;

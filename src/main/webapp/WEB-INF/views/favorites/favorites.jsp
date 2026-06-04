@@ -36,7 +36,7 @@
                             </p>
                             <div class="d-flex justify-content-between align-items-center">
                                 <span class="fw-bold text-success">
-                                    <fmt:formatNumber value="${property.price}" type="number" maxFractionDigits="0"/> ₽
+                                    <fmt:formatNumber value="${property.price}" type="number" maxFractionDigits="0"/> Br
                                 </span>
                                 <form method="POST"
                                       action="${pageContext.request.contextPath}/favorites/remove">

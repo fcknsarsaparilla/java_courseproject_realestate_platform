@@ -43,7 +43,7 @@ class TransactionServiceTest {
         p.setId(10L);
         p.setSeller(seller);
         p.setTitle("Тестовая квартира");
-        p.setCity("Москва");
+        p.setCity("Минск");
         p.setAddress("ул. Тверская, 1");
         p.setArea(BigDecimal.valueOf(50));
         p.setPrice(BigDecimal.valueOf(5_000_000));

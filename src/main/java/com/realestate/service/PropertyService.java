@@ -62,7 +62,7 @@ public class PropertyService {
             property.setAddress(address.trim());
             property.setArea(area);
             property.setPrice(price);
-            property.setCurrency(currency != null ? currency : "RUB");
+            property.setCurrency(currency != null ? currency : "BYN");
             property.setRooms(rooms);
             property.setFloor(floor);
             property.setTotalFloors(totalFloors);

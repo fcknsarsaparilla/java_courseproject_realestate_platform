@@ -1,5 +1,5 @@
 /**
- * РиелторПро — Клиентский JavaScript
+ * Hair BNB — Клиентский JavaScript
  * Vanilla JS, без внешних зависимостей (кроме Bootstrap)
  */
 

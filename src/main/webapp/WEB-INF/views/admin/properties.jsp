@@ -36,7 +36,7 @@
                         <td><c:out value="${p.seller.fullName}"/></td>
                         <td>${p.propertyType.displayName}</td>
                         <td><c:out value="${p.city}"/></td>
-                        <td><fmt:formatNumber value="${p.price}" type="number" maxFractionDigits="0"/> ₽</td>
+                        <td><fmt:formatNumber value="${p.price}" type="number" maxFractionDigits="0"/> Br</td>
                         <td>
                             <c:choose>
                                 <c:when test="${p.sold}"><span class="badge bg-danger">Продано</span></c:when>
